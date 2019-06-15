@@ -1,1 +1,1 @@
-![robot](images/robot.png)
+![robot](J:/vscode/images/robot.png)
